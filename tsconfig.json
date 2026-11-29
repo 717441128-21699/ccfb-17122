@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "none",
+    "outFile": "dist/game.js",
+    "strict": true,
+    "lib": ["ES2017", "DOM"]
+  },
+  "files": ["src/acoustics.ts", "src/bamboo.ts", "src/audio.ts", "src/ui.ts"]
+}

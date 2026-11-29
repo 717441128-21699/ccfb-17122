@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>制笛学徒</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>制笛学徒 <small>—— 给师傅做一支音准的竹笛</small></h1>
+  <div id="status"></div>
+</header>
+<nav id="tabs">
+  <button data-page="select" class="on">选竹 · 测量</button>
+  <button data-page="drill">开孔 · 加工</button>
+  <button data-page="play">吹奏 · 调音</button>
+  <button data-page="score">师傅评分</button>
+</nav>
+<main>
+  <section id="page-select" class="page on"></section>
+  <section id="page-drill" class="page"></section>
+  <section id="page-play" class="page"></section>
+  <section id="page-score" class="page"></section>
+</main>
+<footer>声学模型:两端开口管 + 吹孔/音孔末端修正(孔越小修正越大) + 内径截面摄动(高低八度权重不同) + 叉口拖长 · Web Audio 合成</footer>
+<script src="dist/game.js"></script>
+</body>
+</html>

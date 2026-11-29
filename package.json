@@ -1,0 +1,13 @@
+{
+  "name": "dizi-apprentice",
+  "version": "1.0.0",
+  "description": "制笛学徒 —— 竹笛制作解谜游戏(管乐器声学模型)",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node test/model-test.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
